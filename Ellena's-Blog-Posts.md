@@ -1,1 +1,0 @@
-This is where Ellena's blog posts will be housed.
