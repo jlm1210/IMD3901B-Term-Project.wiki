@@ -1,3 +1,5 @@
+Date: Jan 31st, 2024
+
 Introduction/ Overview:
 In the early stages of our Design Studio 3 course term project this week, our team, Jenny, Christie, Ellena, and myself, was formed officially on Discord. We are actively involved in initial discussions and brainstorming sessions to generate various ideas for our project. The central focus lies in conceptualizing and crafting a unique VR escape room concept for the Ingenium Center.
 
