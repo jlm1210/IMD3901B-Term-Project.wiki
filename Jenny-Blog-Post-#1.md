@@ -1,3 +1,5 @@
+January 31st, 2024
+
 This week was successful by establishing a start to our term project.
 
 The main challenge we faced was figuring out how to approach this project. We had our questions answered in class today, which helped us understand what we need to accomplish. The other challenge was coming up with ideas. We brainstormed some ideas initially, but the way we interpreted the assignment changed so we need to have another brainstorming session.
