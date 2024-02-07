@@ -1,5 +1,9 @@
 # Ellena Blog Post #2
-Feb 7th, 2024
+Feb 7th, 2024 
+
+***
+
+Project Backlog: https://trello.com/b/OLdvjsnW/design-studio-3-term-project-backlog
 
 ## Overview:
 This was our first real week of group work on this project. We started by further discussing potential ideas before settling on our final idea of an escape room style experience in a 1950s medical facility. We also set up our project/sprint board, populated it with backlog tasks and divided tasks by group member for this coming week. We are currently working on our proposal document, which will help to further flesh out exactly how our experience will work.
