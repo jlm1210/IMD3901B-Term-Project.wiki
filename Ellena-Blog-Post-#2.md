@@ -14,3 +14,4 @@ Luckily there was a short demo during the Wednesday class (and it was mentioned 
 About 6 hours of total work.
 
 ## Media:
+![Capture](https://github.com/jlm1210/IMD3901B-Term-Project/assets/22648056/2ae0da15-cad3-4dc2-b9df-45ea98815982)
