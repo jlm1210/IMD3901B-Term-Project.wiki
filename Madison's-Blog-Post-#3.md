@@ -4,7 +4,7 @@ This week was focused on trying to complete our proposal document, while continu
 
 ## Challenges
 
-Throughout this process, there have been a few challenges which were navigating through Maya's quirks as a software. There were times when my mouse wouldn't click onto an object, it would just keep moving it in perspective mode. I did find a fix to this which resulted in me having to restart Maya and re-opening the software. Another challenge I encountered was navigating gitHub as I'm still not that familiar, but with time I do find that I'm getting used to the way it works. 
+Throughout this process, I encountered a few challenges related to navigating Maya's unique features as a software platform. At times, I faced difficulties where my mouse wouldn't click onto objects, instead, it would simply move them around in perspective mode. Fortunately, I found a solution by restarting Maya and reopening the software. Additionally, I experienced some hurdles in understanding GitHub, as I'm still in the process of familiarizing myself with its workings. Nevertheless, I am steadily improving my proficiency with it over time.
 
 ## Successes
 
@@ -13,3 +13,5 @@ There have been many successes this week, I was able to finish a few models as w
 ## Number of Hours Spent on Project: 8 hours 
 
 ## One piece of media
+
+![image](https://github.com/jlm1210/IMD3901B-Term-Project/assets/102493047/2cadaafb-a2de-461f-8e65-a65075ddb19c)
