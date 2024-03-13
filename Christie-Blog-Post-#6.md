@@ -1,3 +1,5 @@
+### Trello: https://trello.com/b/OLdvjsnW/design-studio-3-term-project-backlog
+
 ### Overview:
 We spent a lot of this week working on assignments, but we still managed to get some work on this project done as well! Some stuff we did this week was to start to  work on the UI and inventory code, get the rooms finalized and into aframe, finish some more object models and textures, and work on some posters for one of the puzzles. This project will have our full-focus again after this Thursday, when our 3D CG assignment is done and we will have more free time! 
 
