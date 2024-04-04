@@ -1,15 +1,16 @@
 ## Overview/ Introduction: 
 
-This week for me has been about finalizing the rooms for the experience. I'm still working on reducing the amount of storage of the room. But I was able to complete the medicine bottles that will be used for one of our puzzles. This week, I didn't get as much done as I was having issues with Maya. But I was able to get some texturing done to compensate for the modeling that is still a work in progress. 
+This week has primarily revolved around completing the rooms for our project. I'm still in the process of minimizing room storage. However, I managed to finish crafting the medicine bottles required for one of our puzzles. Progress was a bit slower than anticipated due to challenges with the Maya software. Nonetheless, I made up for it by advancing with texturing, although the modelling aspect is still ongoing.
 
 ## Challenges: 
 
-My main challenge was just the maya application on my computer not opening. I restarted my desktop and for some reason, Maya didn't seem to open. I was getting an error message along the lines of 'can't find the maya.exe file'. I ended up deleting Maya and re-installing it again. That was the only real challenge I had this week. 
+My primary hurdle was encountering difficulties with the Maya application on my computer, which refused to open despite multiple attempts. Upon restarting my desktop, I consistently received an error message stating that the 'maya.exe' file couldn't be located. Ultimately, I had to resort to uninstalling Maya and reinstalling it to resolve the issue. This was the sole significant challenge I faced throughout the week.
 
 ## Successes
 
-There was success this week for texturing for me. I was able to finish texturing a few of the interactive objects 
+This week brought success in the realm of texturing for me. I successfully completed texturing several interactive objects intended for use in our puzzles. While I still need to model the various states for certain objects, the majority of them are now textured.
 
 ## Number of Hours Spent: 5 hours
 
-## Piece of Media
+## Piece of Media: 
+<img width="1676" alt="Screenshot 2024-04-03 at 8 18 13 PM" src="https://github.com/jlm1210/IMD3901B-Term-Project/assets/102493047/5dfff5a4-fa40-4b05-a6f8-7d7b2489f25c">
