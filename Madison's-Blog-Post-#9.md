@@ -13,4 +13,4 @@ This week brought success in the realm of texturing for me. I successfully compl
 ## Number of Hours Spent: 5 hours
 
 ## Piece of Media: 
-<img width="1676" alt="Screenshot 2024-04-03 at 8 18 13 PM" src="https://github.com/jlm1210/IMD3901B-Term-Project/assets/102493047/5dfff5a4-fa40-4b05-a6f8-7d7b2489f25c">
+<img width="1676" alt="Screenshot 2024-04-03 at 8 18 13 PM" src="https://github.com/jlm1210/IMD3901B-Term-Project/assets/102493047/da7b80d2-a68d-4bf4-87fe-771ef36a18e8">
